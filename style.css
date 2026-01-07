@@ -13,6 +13,13 @@ p {
     font-size: 18px;
 }
 
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
 #component-container {
     display: flex;
     align-items: center;
@@ -20,10 +27,6 @@ p {
 
     width: 736px;
     height: 512px;
-    margin-top: 7rem;
-
-    margin-left: auto;
-    margin-right: auto;
     
 }
 
